@@ -181,7 +181,7 @@ export default function ListingScreen() {
             <View style={{ flex: 1 }}>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
                 <Text variant="bodyStrong" numberOfLines={1}>{l.seller.full_name}</Text>
-                <Ionicons name="checkmark-circle" size={16} color={c.success} accessibilityLabel="Verified school account" />
+                <Ionicons name="checkmark-circle" size={16} color={c.info} accessibilityLabel="Verified school account" />
               </View>
               <Text variant="small" color="textMuted">{l.seller.member_type === 'staff' ? 'Staff' : 'Student'} · Lancaster University Ghana</Text>
               {stats && (

@@ -34,7 +34,7 @@ export default function Me() {
           <View style={{ flex: 1 }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
               <Text variant="heading" numberOfLines={1}>{profile.full_name}</Text>
-              <Ionicons name="checkmark-circle" size={17} color={c.success} />
+              <Ionicons name="checkmark-circle" size={17} color={c.info} />
             </View>
             <Text variant="small" color="textMuted" numberOfLines={1}>{email}</Text>
             <Text variant="small" color="textMuted">

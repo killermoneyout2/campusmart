@@ -13,61 +13,64 @@ export type Palette = {
   text: string;
   textMuted: string;
   textFaint: string;
-  brand: string;       // Passify purple: buttons, active states
-  onBrand: string;     // text and icons on purple
-  brandSoft: string;   // purple tint backgrounds
+  brand: string;       // Passify Market coral: buttons, active states
+  onBrand: string;     // text and icons on coral
+  brandSoft: string;   // coral tint backgrounds
   ink: string;         // deep night: headers, dark buttons
   onInk: string;
   success: string;
   successSoft: string;
   danger: string;
   dangerSoft: string;
-  info: string;
+  info: string;        // Passify purple: verified badges, wanted posts
   overlay: string;
   shadow: string;
 };
 
-// Passify brand: purple #534AB7, green #1D9E75, deep night #1A1830, cream #FAF9F6.
+// Passify Market: its own coral, with Passify purple (#534AB7) as the family
+// accent (verified badges, wanted posts), like Passify Agora does with gold.
+// Button coral is deepened to #D24125 so white text passes WCAG AA (4.6:1);
+// the brighter #F0573A is used only where there is no small text (the icon).
 const light: Palette = {
-  bg: '#FAF9F6',
+  bg: '#FBF8F6',
   surface: '#FFFFFF',
-  surfaceAlt: '#F1EFF8',
-  border: '#E4E1EE',
-  text: '#1A1830',
-  textMuted: '#5E5A75',
-  textFaint: '#928EA6',
-  brand: '#534AB7',
+  surfaceAlt: '#F5EEEB',
+  border: '#EBE1DD',
+  text: '#1C1414',
+  textMuted: '#6A5D59',
+  textFaint: '#9E908C',
+  brand: '#D24125',
   onBrand: '#FFFFFF',
-  brandSoft: '#EEEDFE',
-  ink: '#1A1830',
+  brandSoft: '#FFEDE8',
+  ink: '#1C1414',
   onInk: '#FFFFFF',
   success: '#1D9E75',
   successSoft: '#E1F5EE',
-  danger: '#C9384A',
-  dangerSoft: '#FCE6E9',
-  info: '#1D9E75',
-  overlay: 'rgba(26,24,48,0.55)',
-  shadow: 'rgba(26,24,48,0.12)',
+  danger: '#B3261E',
+  dangerSoft: '#FBE4E2',
+  info: '#534AB7',
+  overlay: 'rgba(28,20,20,0.55)',
+  shadow: 'rgba(28,20,20,0.12)',
 };
 
 const dark: Palette = {
-  bg: '#100F1E',
-  surface: '#1A1830',
-  surfaceAlt: '#26233F',
-  border: '#33304F',
-  text: '#F3F2FA',
-  textMuted: '#ABA7C4',
-  textFaint: '#76728F',
-  brand: '#8F87F0',
-  onBrand: '#100F1E',
-  brandSoft: '#2A2654',
-  ink: '#F3F2FA',
-  onInk: '#1A1830',
+  bg: '#140F0E',
+  surface: '#1F1817',
+  surfaceAlt: '#2B2220',
+  border: '#3A2E2B',
+  text: '#F7F1EF',
+  textMuted: '#B9AAA5',
+  textFaint: '#7F716C',
+  brand: '#FF7A5C',
+  onBrand: '#1C1414',
+  brandSoft: '#3D211A',
+  ink: '#F7F1EF',
+  onInk: '#1C1414',
   success: '#3FCB9C',
   successSoft: '#123A2E',
-  danger: '#F2707F',
-  dangerSoft: '#3D1A22',
-  info: '#3FCB9C',
+  danger: '#FF8A80',
+  dangerSoft: '#3D1A1A',
+  info: '#A59EF0',
   overlay: 'rgba(0,0,0,0.65)',
   shadow: 'rgba(0,0,0,0.5)',
 };

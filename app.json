@@ -21,7 +21,7 @@
       "package": "com.ttrfoundry.passifymarket",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#534AB7"
+        "backgroundColor": "#F0573A"
       },
       "permissions": [
         "CAMERA",
@@ -37,8 +37,8 @@
       "favicon": "./assets/favicon.png",
       "name": "Passify Market \u2014 Lancaster University Ghana",
       "shortName": "Passify Market",
-      "themeColor": "#534AB7",
-      "backgroundColor": "#FAF9F6"
+      "themeColor": "#F0573A",
+      "backgroundColor": "#FBF8F6"
     },
     "plugins": [
       "expo-router",
@@ -50,7 +50,7 @@
         {
           "image": "./assets/splash-icon.png",
           "imageWidth": 160,
-          "backgroundColor": "#534AB7"
+          "backgroundColor": "#F0573A"
         }
       ],
       [
@@ -64,7 +64,7 @@
         "expo-notifications",
         {
           "icon": "./assets/notification-icon.png",
-          "color": "#534AB7"
+          "color": "#F0573A"
         }
       ]
     ],

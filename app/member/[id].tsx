@@ -57,7 +57,7 @@ export default function Member() {
         <Avatar name={p.full_name} url={p.avatar_url} size={92} />
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: space.md }}>
           <Text variant="title">{p.full_name}</Text>
-          <Ionicons name="checkmark-circle" size={20} color={c.success} accessibilityLabel="Verified school account" />
+          <Ionicons name="checkmark-circle" size={20} color={c.info} accessibilityLabel="Verified school account" />
         </View>
         <Text color="textMuted" style={{ marginTop: 2 }}>
           {p.member_type === 'staff' ? 'Staff' : 'Student'}{p.programme ? ` · ${p.programme}` : ''}{p.year_of_study ? ` · Year ${p.year_of_study}` : ''}

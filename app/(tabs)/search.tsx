@@ -173,7 +173,7 @@ function FilterSheet({ visible, value, onClose, onApply }: {
 const styles = StyleSheet.create({
   box: { flexDirection: 'row', alignItems: 'center', height: 50, borderRadius: radius.md, borderWidth: 1, paddingHorizontal: 14 },
   sheet: { position: 'absolute', left: 0, right: 0, bottom: 0, maxHeight: '88%', borderTopLeftRadius: 24, borderTopRightRadius: 24,
-    width: '100%', maxWidth: 640, alignSelf: 'center' },
+    width: '100%', maxWidth: 640, marginHorizontal: 'auto' },
   grab: { width: 40, height: 5, borderRadius: 3, alignSelf: 'center', marginTop: 10 },
   label: { marginTop: space.xl, marginBottom: space.md, letterSpacing: 0.6 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap', rowGap: space.sm },

@@ -102,7 +102,7 @@ export function Button({ title, onPress, variant = 'primary', icon, loading, dis
   return (
     <Pressable
       onPress={() => { if (off) return; tap(variant === 'primary' ? 'medium' : 'light'); onPress?.(); }}
-      accessibilityRole="button" accessibilityState={{ disabled: !!off, busy: !!loading }}
+      accessibilityRole="button" accessibilityLabel={title} accessibilityState={{ disabled: !!off, busy: !!loading }}
       style={({ pressed }) => [styles.button, { backgroundColor: bg, height: size === 'lg' ? 52 : 42,
         opacity: off ? 0.5 : pressed ? 0.85 : 1, transform: [{ scale: pressed ? 0.98 : 1 }] }, style]}>
       {loading ? <ActivityIndicator color={fg} /> : (
@@ -149,7 +149,7 @@ export function Input({ label, error, hint, icon, style, right, ...rest }: TextI
 export function Chip({ label, active, onPress, icon }: { label: string; active?: boolean; onPress?: () => void; icon?: IconName }) {
   const c = useColors();
   return (
-    <Pressable onPress={() => { tap(); onPress?.(); }} accessibilityRole="button" accessibilityState={{ selected: !!active }}
+    <Pressable onPress={() => { tap(); onPress?.(); }} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ selected: !!active }}
       style={({ pressed }) => [styles.chip, {
         backgroundColor: active ? c.ink : c.surface, borderColor: active ? c.ink : c.border, opacity: pressed ? 0.8 : 1 }]}>
       {icon && <Ionicons name={icon} size={15} color={active ? c.onInk : c.textMuted} style={{ marginRight: 6 }} />}
@@ -185,7 +185,7 @@ export function Row({ icon, label, value, onPress, danger, last }: {
 }) {
   const c = useColors();
   return (
-    <Pressable onPress={() => { tap(); onPress?.(); }} accessibilityRole="button"
+    <Pressable onPress={() => { tap(); onPress?.(); }} accessibilityRole="button" accessibilityLabel={value ? `${label}, ${value}` : label}
       style={({ pressed }) => [styles.row, !last && { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: c.border },
         pressed && { backgroundColor: c.surfaceAlt }]}>
       <View style={[styles.rowIcon, { backgroundColor: danger ? c.dangerSoft : c.surfaceAlt }]}>

@@ -37,7 +37,7 @@ export default function Notifications() {
           contentContainerStyle={{ paddingBottom: 80, width: '100%', maxWidth: 720, alignSelf: 'center' }}
           ItemSeparatorComponent={() => <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: c.border, marginLeft: 72 }} />}
           renderItem={({ item }) => (
-            <Pressable onPress={() => router.push(routeFor(item.data) as never)} accessibilityRole="button"
+            <Pressable onPress={() => router.push(routeFor(item.data, item.type) as never)} accessibilityRole="button"
               style={({ pressed }) => [styles.row, !item.read_at && { backgroundColor: c.brandSoft }, pressed && { opacity: 0.8 }]}>
               <View style={[styles.icon, { backgroundColor: c.surfaceAlt }]}>
                 <Ionicons name={ICON[item.type]} size={20} color={c.text} />

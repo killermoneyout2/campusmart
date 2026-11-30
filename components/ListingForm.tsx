@@ -114,7 +114,7 @@ export function ListingForm({ initial, initialKind = 'offer', onSaved }: {
           {!editing && (
             <View style={[styles.segment, { backgroundColor: c.surfaceAlt }]}>
               {(['offer', 'wanted'] as const).map((k) => (
-                <Pressable key={k} onPress={() => { tap(); setKind(k); setErrors({}); }} accessibilityRole="tab"
+                <Pressable key={k} onPress={() => { tap(); setKind(k); setErrors({}); }} accessibilityRole="tab" accessibilityLabel={k === 'offer' ? 'I\'m selling' : 'I\'m looking for'}
                   accessibilityState={{ selected: kind === k }}
                   style={[styles.segmentItem, kind === k && { backgroundColor: c.surface }]}>
                   <Ionicons name={k === 'offer' ? 'pricetag-outline' : 'search-outline'} size={16} color={c.text} />
@@ -176,7 +176,7 @@ export function ListingForm({ initial, initialKind = 'offer', onSaved }: {
               <Text variant="smallStrong" color="textMuted" style={{ marginTop: space.lg, marginBottom: 8 }}>Condition</Text>
               <View style={{ gap: space.sm }}>
                 {CONDITIONS.map((x) => (
-                  <Pressable key={x.key} onPress={() => { tap(); setCondition(x.key); }} accessibilityRole="radio"
+                  <Pressable key={x.key} onPress={() => { tap(); setCondition(x.key); }} accessibilityRole="radio" accessibilityLabel={x.label}
                     accessibilityState={{ checked: condition === x.key }}
                     style={[styles.radio, { borderColor: condition === x.key ? c.text : c.border, backgroundColor: c.surface }]}>
                     <Ionicons name={condition === x.key ? 'radio-button-on' : 'radio-button-off'} size={20} color={condition === x.key ? c.text : c.textFaint} />

@@ -15,8 +15,9 @@ if (Platform.OS !== 'web') {
 }
 
 // Where a tapped notification should open.
-export function routeFor(data: Record<string, unknown> | undefined) {
+export function routeFor(data: Record<string, unknown> | undefined, type?: string) {
   if (!data) return '/notifications';
+  if ((type ?? data.type) === 'sold' && data.listing_id) return `/review/${data.listing_id}`;
   if (data.conversation_id) return `/chat/${data.conversation_id}`;
   if (data.listing_id) return `/listing/${data.listing_id}`;
   if (data.profile_id) return `/member/${data.profile_id}`;

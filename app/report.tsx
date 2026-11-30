@@ -54,7 +54,7 @@ export default function Report() {
       </Text>
       <View style={{ gap: space.sm }}>
         {REPORT_REASONS.map((r) => (
-          <Pressable key={r.key} onPress={() => { tap(); setReason(r.key); }} accessibilityRole="radio"
+          <Pressable key={r.key} onPress={() => { tap(); setReason(r.key); }} accessibilityRole="radio" accessibilityLabel={r.label}
             accessibilityState={{ checked: reason === r.key }}
             style={{ flexDirection: 'row', alignItems: 'center', padding: space.md, borderRadius: radius.md, borderWidth: 1.5,
               borderColor: reason === r.key ? c.text : c.border, backgroundColor: c.surface }}>

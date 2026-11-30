@@ -363,5 +363,5 @@ const styles = StyleSheet.create({
   topBar: { position: 'absolute', left: 12, right: 12, flexDirection: 'row', justifyContent: 'space-between' },
   bottom: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: space.lg, paddingTop: space.md, borderTopWidth: StyleSheet.hairlineWidth },
   sheet: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: space.xl, paddingBottom: 40, borderTopLeftRadius: 24, borderTopRightRadius: 24,
-    maxHeight: '80%', width: '100%', maxWidth: 640, alignSelf: 'center' },
+    maxHeight: '80%', width: '100%', maxWidth: 640, marginHorizontal: 'auto' },
 });

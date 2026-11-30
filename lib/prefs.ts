@@ -2,7 +2,7 @@
 // AsyncStorage works on phones and falls back to localStorage on the web.
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const KEY = (k: string) => `campusmart.${k}`;
+const KEY = (k: string) => `passifymarket.${k}`;
 
 export const prefs = {
   async get(k: string): Promise<string | null> {

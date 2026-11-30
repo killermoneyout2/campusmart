@@ -16,7 +16,7 @@ import { useRecent } from '@/hooks/useRecent';
 import { useUserId } from '@/stores/auth';
 import type { ProfileStats } from '@/types/database';
 
-const SITE = 'https://campusmart.ttrfoundry.com';
+const SITE = 'https://market.passify.site';
 
 export default function ListingScreen() {
   const c = useColors();
@@ -71,7 +71,7 @@ export default function ListingScreen() {
 
   const share = () => {
     const url = `${SITE}/listing/${l.id}`;
-    const text = `${l.title} · ${formatPrice(l)} on CampusMart`;
+    const text = `${l.title} · ${formatPrice(l)} on Passify Market`;
     if (Platform.OS === 'web' && typeof navigator !== 'undefined') {
       const nav = navigator as Navigator & { share?: (d: object) => Promise<void> };
       if (nav.share) nav.share({ title: text, url }).catch(() => {});
@@ -335,7 +335,7 @@ function SoldSheet({ visible, listingId, onClose, onDone }: {
       <View style={[styles.sheet, { backgroundColor: c.bg }]}>
         <Text variant="title">Who bought it?</Text>
         <Text color="textMuted" style={{ marginTop: 4, marginBottom: space.lg }}>
-          Choosing the buyer lets you both leave a review, which builds trust on CampusMart.
+          Choosing the buyer lets you both leave a review, which builds trust on Passify Market.
         </Text>
         {buyers === null ? <Loading /> : (
           <View style={{ gap: space.sm }}>
@@ -347,7 +347,7 @@ function SoldSheet({ visible, listingId, onClose, onDone }: {
               </Card>
             ))}
             {buyers.length === 0 && <Text variant="small" color="textMuted">Nobody has messaged you about this listing yet.</Text>}
-            <Button title="Sold outside CampusMart" variant="secondary" loading={busy === 'none'} onPress={() => mark(null)} style={{ marginTop: space.sm }} />
+            <Button title="Sold outside Passify Market" variant="secondary" loading={busy === 'none'} onPress={() => mark(null)} style={{ marginTop: space.sm }} />
           </View>
         )}
       </View>

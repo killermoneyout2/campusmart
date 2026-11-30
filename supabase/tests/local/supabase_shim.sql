@@ -39,6 +39,6 @@ alter default privileges in schema public grant all on tables    to anon, authen
 alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
 alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
 
--- CampusMart additions: bucket limits, as on Supabase.
+-- Passify Market additions: bucket limits, as on Supabase.
 alter table storage.buckets add column if not exists file_size_limit bigint;
 alter table storage.buckets add column if not exists allowed_mime_types text[];

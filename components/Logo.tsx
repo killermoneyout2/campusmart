@@ -6,10 +6,10 @@ export function Logo({ size = 40, withName, onDark }: { size?: number; withName?
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
       <Image source={require('@/assets/logo.png')} style={{ width: size, height: size, borderRadius: size * 0.22 }}
-        accessibilityLabel="CampusMart" />
+        accessibilityLabel="Passify Market" />
       {withName && (
         <Text variant="heading" color={onDark ? '#FFFFFF' : 'text'} style={{ fontSize: size * 0.5, lineHeight: size * 0.6 }}>
-          CampusMart
+          Passify Market
         </Text>
       )}
     </View>

@@ -1,4 +1,4 @@
-// CampusMart UI primitives. Everything takes colours from the theme.
+// Passify Market UI primitives. Everything takes colours from the theme.
 import React, { ReactNode, useEffect, useRef } from 'react';
 import {
   ActivityIndicator, Animated, KeyboardAvoidingView, Platform, Pressable, ScrollView,

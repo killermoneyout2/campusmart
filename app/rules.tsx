@@ -4,9 +4,9 @@ import { SUPPORT_EMAIL } from '@/lib/catalog';
 export default function Rules() {
   return (
     <InfoPage title="Community rules" updated="30 November 2026"
-      intro="CampusMart is a marketplace for the Lancaster University Ghana community. By using it you agree to these rules and to the university's own code of conduct."
+      intro="Passify Market is a marketplace for the Lancaster University Ghana community. By using it you agree to these rules and to the university's own code of conduct."
       blocks={[
-        { h: 'Who can use CampusMart', icon: 'school-outline', p:
+        { h: 'Who can use Passify Market', icon: 'school-outline', p:
           'Current students and staff with a Lancaster University Ghana email address. One account per person. Don\'t share your account.' },
         { h: 'What you can\'t sell', icon: 'close-circle-outline', list: [
           'Alcohol, tobacco, vapes, drugs or prescription medicine.',
@@ -24,7 +24,7 @@ export default function Rules() {
         { h: 'Be respectful', icon: 'people-outline', p:
           'No harassment, threats, discrimination, or sexual content, in listings, profiles or chats. Don\'t spam, and don\'t post the same item over and over (use "Bump" once a day instead).' },
         { h: 'Deals are between members', icon: 'swap-horizontal-outline', p:
-          'CampusMart helps you find and talk to each other. Payments happen directly between members, by MoMo or cash; CampusMart never holds money and isn\'t a party to the sale. Follow the safety tips.' },
+          'Passify Market helps you find and talk to each other. Payments happen directly between members, by MoMo or cash; Passify Market never holds money and isn\'t a party to the sale. Follow the safety tips.' },
         { h: 'Moderation', icon: 'shield-half-outline', p:
           'Moderators can remove listings and suspend accounts that break these rules. Moderators can\'t read your chats; when you report a message, they see only that message. Serious cases may be passed to the university.' },
         { h: 'Questions', icon: 'mail-outline', p: `Write to ${SUPPORT_EMAIL}.` },

@@ -1,9 +1,9 @@
-# CampusMart
+# Passify Market
 
 The marketplace for Lancaster University Ghana. Students and staff buy and sell
 textbooks, notes, electronics, clothes, rooms and services, chat in the app, and
 meet on campus to pay by MoMo or cash. One Expo codebase builds the Android app,
-the iPhone app and the website (campusmart.ttrfoundry.com).
+the iPhone app and the website (market.passify.site).
 
 Run by TTR Foundry, built by Africode Studios.
 
@@ -44,7 +44,7 @@ npm run test:db             # needs a local PostgreSQL (PG* env vars)
 
 ## Set up a Supabase project
 
-1. Create the project (region: Frankfurt).
+1. Create the project (region: EU; this one is in Ireland).
 2. SQL editor: run `supabase/migrations/001_core.sql`, then `002_push.sql`.
 3. Authentication → Sign In / Providers → Email: keep "Confirm email" on.
    Email templates → "Confirm signup" and "Reset password": use `{{ .Token }}` (the 6-digit code), not the link.

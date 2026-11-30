@@ -1,4 +1,4 @@
--- CampusMart security rules. Runs in one transaction and rolls back.
+-- Passify Market security rules. Runs in one transaction and rolls back.
 -- Members: A = Ama (student), B = Kofi (student), C = Esi (staff, moderator), D = Yaw (student)
 begin;
 

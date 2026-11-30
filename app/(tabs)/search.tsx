@@ -63,7 +63,7 @@ export default function Search() {
       <View style={{ paddingHorizontal: grid.pad + grid.sidePad, paddingTop: space.md }}>
         <View style={[styles.box, { backgroundColor: c.surface, borderColor: c.border }]}>
           <Ionicons name="search" size={19} color={c.textFaint} />
-          <TextInput ref={input} value={text} onChangeText={setText} placeholder="Search CampusMart"
+          <TextInput ref={input} value={text} onChangeText={setText} placeholder="Search Passify Market"
             placeholderTextColor={c.textFaint} returnKeyType="search" autoCorrect={false}
             style={{ flex: 1, marginLeft: 10, color: c.text, fontFamily: font.body, fontSize: 16, height: '100%' }} />
           {text ? (

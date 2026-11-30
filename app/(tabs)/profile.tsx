@@ -77,7 +77,7 @@ export default function Me() {
       </Card>
 
       <Text variant="small" color="textFaint" style={{ textAlign: 'center', marginTop: space.xxl }}>
-        CampusMart 2.0 · Made by TTR Foundry and Africode Studios
+        Passify Market 2.0 · Part of Passify · Made by TTR Foundry and Africode Studios
       </Text>
     </Screen>
   );

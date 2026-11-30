@@ -45,7 +45,7 @@ export default function SignUp() {
       <Header title="" />
       <Text variant="title">Create your account</Text>
       <Text color="textMuted" style={{ marginTop: 6, marginBottom: space.xxl }}>
-        CampusMart is only for Lancaster University Ghana. We'll send a code to your school email.
+        Passify Market is only for Lancaster University Ghana. We'll send a code to your school email.
       </Text>
 
       <Input label="Full name" value={name} onChangeText={setName} placeholder="Ama Mensah"

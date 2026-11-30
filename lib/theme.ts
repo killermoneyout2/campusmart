@@ -1,4 +1,4 @@
-// CampusMart design tokens and theme. Every screen reads colours through
+// Passify Market design tokens and theme. Every screen reads colours through
 // useColors()/useThemedStyles(), so light and dark mode stay in step.
 import { useMemo } from 'react';
 import { useColorScheme } from 'react-native';
@@ -13,10 +13,10 @@ export type Palette = {
   text: string;
   textMuted: string;
   textFaint: string;
-  brand: string;       // CampusMart gold: buttons, active states
-  onBrand: string;     // text and icons on gold
-  brandSoft: string;   // gold tint backgrounds
-  ink: string;         // deep brown: headers, dark buttons
+  brand: string;       // Passify purple: buttons, active states
+  onBrand: string;     // text and icons on purple
+  brandSoft: string;   // purple tint backgrounds
+  ink: string;         // deep night: headers, dark buttons
   onInk: string;
   success: string;
   successSoft: string;
@@ -27,46 +27,47 @@ export type Palette = {
   shadow: string;
 };
 
+// Passify brand: purple #534AB7, green #1D9E75, deep night #1A1830, cream #FAF9F6.
 const light: Palette = {
-  bg: '#FAF7F2',
+  bg: '#FAF9F6',
   surface: '#FFFFFF',
-  surfaceAlt: '#F2ECE2',
-  border: '#E7DFD2',
-  text: '#1A1208',
-  textMuted: '#6B5E4E',
-  textFaint: '#9C8F7D',
-  brand: '#D4A017',
-  onBrand: '#1A1208',
-  brandSoft: '#FBF1D3',
-  ink: '#1A1208',
+  surfaceAlt: '#F1EFF8',
+  border: '#E4E1EE',
+  text: '#1A1830',
+  textMuted: '#5E5A75',
+  textFaint: '#928EA6',
+  brand: '#534AB7',
+  onBrand: '#FFFFFF',
+  brandSoft: '#EEEDFE',
+  ink: '#1A1830',
   onInk: '#FFFFFF',
-  success: '#17875E',
-  successSoft: '#DDF3EA',
-  danger: '#C93C3C',
-  dangerSoft: '#FBE3E3',
-  info: '#2F5FC4',
-  overlay: 'rgba(26,18,8,0.55)',
-  shadow: 'rgba(26,18,8,0.10)',
+  success: '#1D9E75',
+  successSoft: '#E1F5EE',
+  danger: '#C9384A',
+  dangerSoft: '#FCE6E9',
+  info: '#1D9E75',
+  overlay: 'rgba(26,24,48,0.55)',
+  shadow: 'rgba(26,24,48,0.12)',
 };
 
 const dark: Palette = {
-  bg: '#120E08',
-  surface: '#1D1810',
-  surfaceAlt: '#2A2318',
-  border: '#382E21',
-  text: '#F6F0E6',
-  textMuted: '#B3A691',
-  textFaint: '#7F7362',
-  brand: '#E8B425',
-  onBrand: '#1A1208',
-  brandSoft: '#3A2E10',
-  ink: '#F6F0E6',
-  onInk: '#1A1208',
-  success: '#3CC68E',
-  successSoft: '#143327',
-  danger: '#F06A6A',
-  dangerSoft: '#3A1A1A',
-  info: '#7FA4FF',
+  bg: '#100F1E',
+  surface: '#1A1830',
+  surfaceAlt: '#26233F',
+  border: '#33304F',
+  text: '#F3F2FA',
+  textMuted: '#ABA7C4',
+  textFaint: '#76728F',
+  brand: '#8F87F0',
+  onBrand: '#100F1E',
+  brandSoft: '#2A2654',
+  ink: '#F3F2FA',
+  onInk: '#1A1830',
+  success: '#3FCB9C',
+  successSoft: '#123A2E',
+  danger: '#F2707F',
+  dangerSoft: '#3D1A22',
+  info: '#3FCB9C',
   overlay: 'rgba(0,0,0,0.65)',
   shadow: 'rgba(0,0,0,0.5)',
 };
@@ -77,8 +78,8 @@ export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 28, xxxl: 40 }
 export const radius = { sm: 8, md: 12, lg: 16, xl: 22, pill: 999 } as const;
 
 export const font = {
-  display: 'Syne_800ExtraBold',
-  heading: 'Syne_700Bold',
+  display: 'Sora_800ExtraBold',
+  heading: 'Sora_700Bold',
   body: 'Inter_400Regular',
   medium: 'Inter_500Medium',
   semibold: 'Inter_600SemiBold',
@@ -86,7 +87,7 @@ export const font = {
 } as const;
 
 export const type = {
-  hero:    { fontFamily: font.display, fontSize: 27, lineHeight: 32, letterSpacing: -0.8 },
+  hero:    { fontFamily: font.display, fontSize: 27, lineHeight: 32, letterSpacing: -0.6 },
   title:   { fontFamily: font.heading, fontSize: 23, lineHeight: 29, letterSpacing: -0.4 },
   heading: { fontFamily: font.heading, fontSize: 18, lineHeight: 24 },
   body:    { fontFamily: font.body, fontSize: 15, lineHeight: 22 },

@@ -33,7 +33,7 @@ export default function Member() {
   if (data === undefined) return <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }}><Loading /></SafeAreaView>;
   if (!data) return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }}>
-      <Header title="" /><Empty icon="person-outline" title="Member not found" body="They may have left CampusMart." />
+      <Header title="" /><Empty icon="person-outline" title="Member not found" body="They may have left Passify Market." />
     </SafeAreaView>
   );
 
@@ -63,7 +63,7 @@ export default function Member() {
           {p.member_type === 'staff' ? 'Staff' : 'Student'}{p.programme ? ` · ${p.programme}` : ''}{p.year_of_study ? ` · Year ${p.year_of_study}` : ''}
         </Text>
         <Text variant="small" color="textFaint" style={{ marginTop: 2 }}>
-          On CampusMart since {new Date(p.created_at).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}
+          On Passify Market since {new Date(p.created_at).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}
         </Text>
         {p.bio ? <Text style={{ marginTop: space.md, textAlign: 'center', maxWidth: 480 }}>{p.bio}</Text> : null}
       </View>

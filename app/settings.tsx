@@ -85,8 +85,8 @@ export default function Settings() {
         <Row icon="shield-checkmark-outline" label="Safety tips" onPress={() => router.push('/safety')} />
         <Row icon="document-text-outline" label="Community rules" onPress={() => router.push('/rules')} />
         <Row icon="lock-closed-outline" label="Privacy policy" onPress={() => router.push('/privacy')} />
-        <Row icon="mail-outline" label="Contact the CampusMart team" value={SUPPORT_EMAIL}
-          onPress={() => Linking.openURL(`mailto:${SUPPORT_EMAIL}?subject=CampusMart`)} last />
+        <Row icon="mail-outline" label="Contact the Passify Market team" value={SUPPORT_EMAIL}
+          onPress={() => Linking.openURL(`mailto:${SUPPORT_EMAIL}?subject=Passify%20Market`)} last />
       </Card>
 
       <Card style={{ marginTop: space.xl }}>

@@ -13,7 +13,7 @@ export function BannedNotice({ reason }: { reason: string | null }) {
       <Ionicons name="lock-closed-outline" size={44} color={c.danger} />
       <Text variant="title" style={{ marginTop: 16, textAlign: 'center' }}>Your account is suspended</Text>
       <Text color="textMuted" style={{ marginTop: 8, textAlign: 'center', maxWidth: 340 }}>
-        A CampusMart moderator suspended this account{reason ? `: ${reason}` : '.'} If you think this is a
+        A Passify Market moderator suspended this account{reason ? `: ${reason}` : '.'} If you think this is a
         mistake, write to {SUPPORT_EMAIL}.
       </Text>
       <Button title="Sign out" variant="secondary" onPress={signOut} style={{ marginTop: 24, alignSelf: 'stretch' }} />

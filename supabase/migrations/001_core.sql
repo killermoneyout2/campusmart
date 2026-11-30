@@ -1,4 +1,4 @@
--- CampusMart core schema: members, listings, saved items, chat, reviews,
+-- Passify Market core schema: members, listings, saved items, chat, reviews,
 -- blocks, reports, notifications and admin tools.
 --
 -- Rules that matter are enforced here, not in the app:
@@ -58,7 +58,7 @@ create or replace function public.guard_school_email() returns trigger
 language plpgsql as $$
 begin
   if public.member_type_for(new.email) is null then
-    raise exception 'CampusMart is for Lancaster University Ghana. Sign up with your school email address.'
+    raise exception 'Passify Market is for Lancaster University Ghana. Sign up with your school email address.'
       using errcode = 'check_violation';
   end if;
   return new;
@@ -206,7 +206,7 @@ begin
   new.seller_id := old.seller_id; new.created_at := old.created_at;
 
   -- bumped_at only moves through bump_listing().
-  if coalesce(current_setting('campusmart.bump', true), '') <> new.id::text then
+  if coalesce(current_setting('market.bump', true), '') <> new.id::text then
     new.bumped_at := old.bumped_at;
   end if;
 
@@ -574,9 +574,9 @@ begin
   if l.bumped_at > now() - interval '24 hours' then
     raise exception 'You can bump a listing once a day.' using errcode = 'check_violation';
   end if;
-  perform set_config('campusmart.bump', p_listing::text, true);
+  perform set_config('market.bump', p_listing::text, true);
   update public.listings set bumped_at = now() where id = p_listing;
-  perform set_config('campusmart.bump', '', true);
+  perform set_config('market.bump', '', true);
 end $$;
 
 -- Members who messaged about my listing: the choices for "sold to".

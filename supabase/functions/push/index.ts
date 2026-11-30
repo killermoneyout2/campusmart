@@ -1,4 +1,4 @@
-// Sends one CampusMart notification to every phone the member is signed in on,
+// Sends one Passify Market notification to every phone the member is signed in on,
 // through Expo's push service. Called by the notifications_push trigger (002_push.sql).
 // Deploy: supabase functions deploy push --no-verify-jwt
 // Secret: supabase secrets set PUSH_SECRET=<same value as vault 'push_secret'>

@@ -39,7 +39,7 @@ export default function Report() {
         <Ionicons name="checkmark-circle" size={64} color={c.success} />
         <Text variant="title" style={{ marginTop: space.lg, textAlign: 'center' }}>Thanks for telling us</Text>
         <Text color="textMuted" style={{ marginTop: space.sm, textAlign: 'center' }}>
-          A CampusMart moderator will review it. We'll send you a notification when it's done. The other person isn't told who reported them.
+          A Passify Market moderator will review it. We'll send you a notification when it's done. The other person isn't told who reported them.
         </Text>
         <Button title="Done" onPress={() => router.back()} style={{ marginTop: space.xxl, alignSelf: 'stretch' }} />
       </View>

@@ -122,7 +122,7 @@ export default function Home() {
       )}
 
       <View style={{ marginTop: space.xxl, marginBottom: space.md }}>
-        <Text variant="heading">Fresh on CampusMart</Text>
+        <Text variant="heading">Fresh on Passify Market</Text>
       </View>
     </View>
   );

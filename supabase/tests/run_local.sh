@@ -4,7 +4,7 @@
 # Connection settings come from the usual PG* environment variables.
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
-db="${1:-campusmart_test}"
+db="${1:-passify_market_test}"
 psql_db() { psql -v ON_ERROR_STOP=1 -q -X -d "$db" "$@"; }
 
 psql -X -q -d postgres -c "drop database if exists $db" -c "create database $db"

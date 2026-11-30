@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "CampusMart",
+    "slug": "campusmart",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "campusmart",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ttrfoundry.campusmart",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "CampusMart uses your photos so you can add pictures to your listings and profile.",
+        "NSCameraUsageDescription": "CampusMart uses the camera so you can photograph items you want to sell.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.ttrfoundry.campusmart",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A1208"
+      },
+      "permissions": ["CAMERA", "VIBRATE"],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "name": "CampusMart — Lancaster University Ghana",
+      "shortName": "CampusMart",
+      "themeColor": "#1A1208",
+      "backgroundColor": "#FAF7F2"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      "expo-image",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 160, "backgroundColor": "#1A1208" }],
+      ["expo-image-picker", {
+        "photosPermission": "CampusMart uses your photos so you can add pictures to your listings and profile.",
+        "cameraPermission": "CampusMart uses the camera so you can photograph items you want to sell."
+      }],
+      ["expo-notifications", { "icon": "./assets/notification-icon.png", "color": "#D4A017" }]
+    ],
+    "experiments": { "typedRoutes": false },
+    "extra": { "eas": { "projectId": "REPLACE_WITH_EAS_PROJECT_ID" } }
+  }
+}
